@@ -1,5 +1,6 @@
 Пример интеграции с другими скриптами: 
 Scripts integration example:
+
 ```
 var onLoad = function(node) {
  ... here we have newly loaded page as "node" ...
@@ -15,6 +16,7 @@ window.addEventListener('AutoPatchWork.DOMNodeInserted', function (e) {
 
 Формат своих паттернов аналогичен оригинальному массиву в JSON:
 Patterns are in JSON array format: 
+
 ```json
 [
 ...
