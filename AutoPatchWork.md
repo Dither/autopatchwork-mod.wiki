@@ -1,0 +1,28 @@
+Пример интеграции с другими скриптами: 
+Scripts integration example:
+```
+var onLoad = function(node) {
+ ... here we have newly loaded page as "node" ...
+var exampleSelQuery = node.querySelectorAll(selectors);
+var exampleXPath = document.evaluate('//body/*[@class="sexy"]', node, null, 9, null);
+ ... fixing something on that page ...
+}
+// Let's parse auto-added pages with our script
+window.addEventListener('AutoPatchWork.DOMNodeInserted', function (e) { 
+    onLoad(e.target); 
+}, false);
+```
+
+Формат своих паттернов аналогичен оригинальному массиву в JSON:
+Patterns are in JSON array format: 
+```json
+[
+...
+{
+"pageElement":"id(\\"test\\")/div[2]/table//tr",
+"url":"^http://(www\\\\.)?test\\.net/(test1|test2)\\\\.php",
+"nextLink":"//div[@class=\\"test-pager\\"]/a[.=\\"\\u00bb\\" or contains(., \\"Next\\")]"
+},
+...
+]
+```
