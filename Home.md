@@ -1,7 +1,7 @@
 Пример интеграции с другими скриптами: 
 Scripts integration example:
 
-```
+```javascript
 var onLoad = function(node) {
  ... here we have newly loaded page as "node" ...
 var exampleSelQuery = node.querySelectorAll(selectors);
