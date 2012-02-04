@@ -1,3 +1,4 @@
+# AutoPatchWork for Opera Wiki
 Пример интеграции с другими скриптами: 
 Scripts integration example:
 
