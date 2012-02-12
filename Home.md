@@ -1,6 +1,6 @@
 # AutoPatchWork for Opera Wiki
-Пример интеграции с другими скриптами: 
-Scripts integration example:
+Пример интеграции с другими скриптами:  
+Scripts integration example:  
 
 ```javascript
 var onLoad = function(node) {
@@ -15,8 +15,8 @@ window.addEventListener('AutoPatchWork.DOMNodeInserted', function (e) {
 }, false);
 ```
 
-Формат своих паттернов аналогичен оригинальному массиву в JSON:
-Patterns are in JSON array format: 
+Формат своих паттернов аналогичен оригинальному массиву в JSON:  
+Patterns are in JSON array format:  
 
 ```json
 [
