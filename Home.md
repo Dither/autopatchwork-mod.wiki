@@ -23,8 +23,10 @@ Patterns are in JSON array format:
 ...
 {
 "pageElement":"id(\\"test\\")/div[2]/table//tr",
-"url":"^http://(www\\\\.)?test\\.net/(test1|test2)\\\\.php",
-"nextLink":"//div[@class=\\"test-pager\\"]/a[.=\\"\\u00bb\\" or contains(., \\"Next\\")]"
+"url":"^http://test\\.net/(pages|catalog)/",
+"nextLink":"//div[@class=\\"test-pager\\"]/a[.=\\"\\u00bb\\" or contains(., \\"Next\\")]", or "nextMask": "http://test.net/pages/|1",
+"disableSeparator":"true",
+"forceAddressChange":"true"
 },
 ...
 ]
