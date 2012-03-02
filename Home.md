@@ -2,16 +2,16 @@
 Пример интеграции с другими скриптами:  
 Scripts integration example:  
 
-```javascript
-var onLoad = function(node) {
- ... here we have newly loaded page as "node" ...
+```javascript  
+var onLoad = function onLoad(node, url) {
+... here we have newly loaded content as "node" ...
 var exampleSelQuery = node.querySelectorAll(selectors);
-var exampleXPath = document.evaluate('//body/*[@class="sexy"]', node, null, 9, null);
- ... fixing something on that page ...
+var exampleXPath = document.evaluate('//div[@id="body"]/*[@class="sexy"]', node, null, 9, null);
+... fixing something on that page ...
 }
 // Let's parse auto-added pages with our script
 window.addEventListener('AutoPatchWork.DOMNodeInserted', function (e) { 
-    onLoad(e.target); 
+    onLoad(e.target, e.target['apw-data-url']); 
 }, false);
 ```
 
