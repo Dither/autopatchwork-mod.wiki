@@ -24,7 +24,8 @@ Patterns are in JSON array format:
 {
 "pageElement":"id(\\"test\\")/div[2]/table//tr",
 "url":"^http://test\\.net/(pages|catalog)/",
-"nextLink":"//div[@class=\\"test-pager\\"]/a[.=\\"\\u00bb\\" or contains(., \\"Next\\")]", or "nextMask": "http://test.net/pages/|1",
+"nextLink":"//div[@class=\\"test-pager\\"]/a[.=\\"\\u00bb\\" or contains(., \\"Next\\")]", 
+or "nextMask": "http://test.net/pages/|1",
 "disableSeparator":"true",
 "forceAddressChange":"true"
 },
