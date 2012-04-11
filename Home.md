@@ -11,14 +11,14 @@ var exampleXPath = document.evaluate('//div[@id="body"]/*[@class="sexy"]', node,
 }
 // Let's parse auto-added pages with our script
 window.addEventListener('AutoPatchWork.DOMNodeInserted', function (e) { 
-    onLoad(e.target, e.target['apw-data-url']); 
+    onLoad(e.target, e.target['data-apw-url']); 
 }, false);
 ```
 
 Формат своих паттернов аналогичен оригинальному массиву в JSON:  
 Patterns are in JSON array format:  
 
-```json
+```
 [
 ...
 {
