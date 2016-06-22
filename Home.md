@@ -2,6 +2,8 @@
 Пример интеграции с другими скриптами:  
 Scripts integration example:  
 
+Old method:  
+
 ```javascript  
 var onLoad = function onLoad(node, url) {
 ... here we have newly loaded content as "node" ...
@@ -15,6 +17,22 @@ window.addEventListener('AutoPatchWork.DOMNodeInserted', function (e) {
 }, false);
 ```
 
+Newer method (first separate script secod using jsPatch in SITEINFO manager:  
+
+```javascript  
+// ==UserScript==
+// @include https://example.com/*
+// ==/UserScript==
+
+function handleNewPageLoad(event) {
+    /* your code parsing event.detail.url or event.detail.htmlDoc or neither but before page appending*/
+}
+document.addEventListener('AutoPatchWork.load', handleNewPageLoad, false);
+```  
+```javascript  
+document.addEventListener('AutoPatchWork.pageloaded', function (event) { siteObject.loadThumbnails(); }, false);
+```
+
 Формат своих паттернов аналогичен оригинальному массиву в JSON:  
 Patterns are in JSON array format:  
 
@@ -23,11 +41,13 @@ Patterns are in JSON array format:
 ...
 {
 "pageElement":"id(\\"test\\")/div[2]/table//tr",
+"removeElement":"//nav[contains(concat(" ", @class, " "), " advert ")]",
 "url":"^http://test\\.net/(pages|catalog)/",
-"nextLink":"//div[@class=\\"test-pager\\"]/a[.=\\"\\u00bb\\" or contains(., \\"Next\\")]", 
+"nextLink":"//div[@class=\\"test-pager\\"]/a[text()=\\"\\u00bb\\" or contains(., \\"Next\\")]", 
 or "nextMask": "http://test.net/pages/|1",
 "disableSeparator":"true",
-"forceAddressChange":"true"
+"forceAddressChange":"true",
+"forceIframe":"true"
 },
 ...
 ]
