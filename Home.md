@@ -2,6 +2,7 @@
 Пример интеграции с другими скриптами:  
 Scripts integration example:  
 
+Старый метод:
 Old method:  
 
 ```javascript  
@@ -17,7 +18,8 @@ window.addEventListener('AutoPatchWork.DOMNodeInserted', function (e) {
 }, false);
 ```
 
-Newer method (first separate script secod using jsPatch in SITEINFO manager:  
+Более новый метод (первый - отдельный скрипт, второй в поле jsPatch в менеджере SITEINFO):
+Newer method (first separate script secod using jsPatch in SITEINFO manager):  
 
 ```javascript  
 // ==UserScript==
