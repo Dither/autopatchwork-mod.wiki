@@ -42,13 +42,14 @@ Custom patterns are in JSON format that's similar to original SIEINFO array:
 [
 ...
 {
-"pageElement":"id(\\"test\\")/div[2]/table//tr",
-"removeElement":"//nav[contains(concat(" ", @class, " "), " advert ")]",
+"pageElement":"id('test')/div[2]/table//tr",
+"removeElement":"//nav[contains(concat(' ', @class, ' '), ' advertis ')]",
 "url":"^http://test\\.net/(pages|catalog)/",
-"nextLink":"//div[@class=\\"test-pager\\"]/a[text()=\\"\\u00bb\\" or contains(., \\"Next\\")]", 
-/*"nextMask": "http://test.net/pages/|1",*/
+"nextLink":"//div[@class='test-pager']/a[text()='\\u00bb' or contains(., 'Next')]", 
+"nextMask": "http://test.net/pages/|1",
 "disableSeparator":"true",
-"forceAddressChange":"true", /* this parameter inverts extension's global setting */
+"forceAddressChange_comment":"this parameter inverts extension's global setting",
+"forceAddressChange":"true",
 "forceIframe":"false",
 "cssPatch": ".page img { min-height:500px; }",
 "jsPatch": "document.addEventListener('AutoPatchWork.pageloaded', function (event) { updThumbs(); }, false);"
