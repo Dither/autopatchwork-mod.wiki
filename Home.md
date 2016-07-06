@@ -46,7 +46,7 @@ Custom patterns are in JSON format that's similar to original SIEINFO array:
 "removeElement":"//nav[contains(concat(' ', @class, ' '), ' advertis ')]",
 "url":"^http://test\\.net/(pages|catalog)/",
 "nextLink":"//div[@class='test-pager']/a[text()='\\u00bb' or contains(., 'Next')]", 
-"nextMask": "http://test.net/pages/|1",
+"alternatively_to_nextLink_-_nextMask": "http://test.net/pages/|1",
 "disableSeparator":"true",
 "forceAddressChange_comment":"this parameter inverts extension's global setting",
 "forceAddressChange":"true",
