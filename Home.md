@@ -35,10 +35,10 @@ document.addEventListener('AutoPatchWork.load', handleNewPageLoad, false);
 document.addEventListener('AutoPatchWork.pageloaded', function (event) { siteObject.loadThumbnails(); }, false);
 ```
 
-Формат своих паттернов аналогичен оригинальному массиву в JSON:  
-Patterns are in JSON array format:  
+Формат своих паттернов аналогичен оригинальному массиву SIEINFO в JSON:  
+Custom patterns are in JSON format that's similar to original SIEINFO array:  
 
-```
+```json
 [
 ...
 {
@@ -46,10 +46,12 @@ Patterns are in JSON array format:
 "removeElement":"//nav[contains(concat(" ", @class, " "), " advert ")]",
 "url":"^http://test\\.net/(pages|catalog)/",
 "nextLink":"//div[@class=\\"test-pager\\"]/a[text()=\\"\\u00bb\\" or contains(., \\"Next\\")]", 
-or "nextMask": "http://test.net/pages/|1",
+/*"nextMask": "http://test.net/pages/|1",*/
 "disableSeparator":"true",
-"forceAddressChange":"true",
-"forceIframe":"true"
+"forceAddressChange":"true", /* this parameter inverts extension's global setting */
+"forceIframe":"false",
+"cssPatch": ".page img { min-height:500px; }",
+"jsPatch": "document.addEventListener('AutoPatchWork.pageloaded', function (event) { updThumbs(); }, false);"
 },
 ...
 ]
