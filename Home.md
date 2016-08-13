@@ -1,4 +1,4 @@
-# AutoPatchWork for Opera Wiki
+# AutoPatchWork Mod Wiki
 Пример интеграции с другими скриптами:  
 Scripts integration example:  
 
@@ -46,11 +46,16 @@ Custom patterns are in JSON format that's similar to original SIEINFO array:
 "removeElement":"//nav[contains(concat(' ', @class, ' '), ' advertis ')]",
 "url":"^http://test\\.net/(pages|catalog)/",
 "nextLink":"//div[@class='test-pager']/a[text()='\\u00bb' or contains(., 'Next')]", 
+"prevLink":"//div[@class='test-pager']/a[contains(text(), 'Previous')]", 
 "alternatively_to_nextLink_-_nextMask": "http://test.net/pages/|1",
 "disableSeparator":"true",
 "forceAddressChange_comment":"this parameter inverts extension's global setting",
-"forceAddressChange":"true",
-"forceIframe":"false",
+"forceAddressChange":true,
+"forceIframe":false,
+"paused": true,
+"id": "1000000009",
+"id_comment": "unique id is required for paused/reversed to work",
+"reversed": true,
 "cssPatch": ".page img { min-height:500px; }",
 "jsPatch": "document.addEventListener('AutoPatchWork.pageloaded', function (event) { updThumbs(); }, false);"
 },
