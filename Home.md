@@ -2,23 +2,7 @@
 Пример интеграции с другими скриптами:  
 Scripts integration example:  
 
-Старый метод:  
-Old method:  
-
-```javascript  
-var onLoad = function onLoad(node, url) {
-... here we have newly loaded content as "node" ...
-var exampleSelQuery = node.querySelectorAll(selectors);
-var exampleXPath = document.evaluate('//div[@id="body"]/*[@class="sexy"]', node, null, 9, null);
-... fixing something on that page ...
-}
-// Let's parse auto-added pages with our script
-window.addEventListener('AutoPatchWork.DOMNodeInserted', function (e) { 
-    onLoad(e.target, e.target['data-apw-url']); 
-}, false);
-```
-
-Более новый метод (первый - отдельный скрипт, второй в поле jsPatch в менеджере SITEINFO):  
+Новый метод (первый - отдельный скрипт, второй в поле jsPatch в менеджере SITEINFO):  
 Newer method (first separate script secod using jsPatch in SITEINFO manager):  
 
 ```javascript  
