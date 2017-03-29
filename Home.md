@@ -48,5 +48,5 @@ Custom patterns are in JSON format that's similar to original SIEINFO array:
 ```
 
 #### FAQ
-Q: Why there are multiple URL access permissions in the `manifest` file?
-A: All of those sites are possible sources of SITEINFO database with the autopager patterns. They were added in case one of the sources goes offline.
+**Q:** Why there are multiple URL access permissions in the `manifest` file?  
+**A:** All of those sites are possible sources of SITEINFO database with the autopager patterns. They were added in case one of the sources goes offline.
