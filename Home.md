@@ -19,8 +19,8 @@ document.addEventListener('AutoPatchWork.load', handleNewPageLoad, false);
 document.addEventListener('AutoPatchWork.pageloaded', function (event) { siteObject.loadThumbnails(); }, false);
 ```
 
-Формат своих паттернов аналогичен оригинальному массиву SIEINFO в JSON:  
-Custom patterns are in JSON format that's similar to original SIEINFO array:  
+Формат своих паттернов аналогичен оригинальному массиву SITEINFO в JSON:  
+Custom patterns are in JSON format that's similar to original SITEINFO array:  
 
 ```json
 [
