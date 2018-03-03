@@ -47,6 +47,8 @@ Custom patterns are in JSON format that's similar to original SITEINFO array:
 ]
 ```
 
+All element path queries allow CSS selectors in them instead of XPath.
+
 #### FAQ
 
 **Q:** _Some site_ is not working, what to do?  
