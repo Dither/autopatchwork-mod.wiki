@@ -48,8 +48,13 @@ Custom patterns are in JSON format that's similar to original SIEINFO array:
 ```
 
 #### FAQ
-**Q:** Why there are multiple URL access permissions in the `manifest` file?  
-**A:** All of those sites are possible sources of SITEINFO database with the autopager patterns. They were added in case one of the sources goes offline. You can remove unused ones as well as `clipboardWrite` manually without losing any actual functionality.  
 
 **Q:** _Some site_ is not working, what to do?  
 **A:** Check if SITEINFO database accessible from the provided DB URLs then verify if rule for the site is present in it and that the rule is correct for the current version of the site.  
+
+**Q:** Why there are multiple URL access permissions in the `manifest` file?  
+**A:** All of those sites are possible sources of SITEINFO database with the autopager patterns. They were added in case one of the sources goes offline. You can remove unused ones as well as `clipboardWrite` manually without losing any actual functionality.  
+
+
+**Q:** `cssPatch` and especially `jsPatch` look insecure if taken from wedata database, aren't they?  
+**A:** Those SITEINFO fields are local! They are filtered out when updating local database from remote one so there is no security threat of 3rd party code unless you add the insecure code by yourself. `cssPatch`/`Stylish` field retrieval is local only by default but it can be allowed from remote from the extension's Options. If `jsPatch` field is updated from a remote database (wedata or other) it is a bug, please report it.  
